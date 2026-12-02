@@ -2221,7 +2221,7 @@ export const baseCards: IBaseCard[] = _baseCards.map((card) => {
       enableEffectRender: true,
       faq: FAQ[card.id],
     },
-    source: CardSource.BASE,
+    source: card.id.startsWith('SE ') ? CardSource.PROMO : CardSource.BASE,
   };
 });
 
